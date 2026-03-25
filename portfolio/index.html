@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" data-aos="slide-down">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" >
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Balaji</span></h1>
+            <h2>Web Developer | Designer</h2>
+            <p>"I specialize in creating modern, responsive, and user-friendly websites, <br>Ready to bring your ideas to life!"</p>
+            <a href="https://drive.google.com/file/d/1TNfY5eUeGq20W_1iafZdEbJYqc43P550/view?usp=drivesdk" class="btn">Resume</a>
+        </div>
+        <img src="./pic.jpeg" alt="Profile Picture" class="profile-pic">
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" data-aos="zoom-in">
+        <h2>About Me</h2>
+        <p>Hello! I'm Balaji, a passionate Web Developer eager to build engaging and interactive web experiences. As a fresher, I am constantly learning and improving my skills to develop modern, responsive, and user-friendly websites. My journey into web development started with a deep curiosity about how websites function, and over time, <br>I have developed a strong foundation in frontend technologies.</p>
+    </section>
+    
+    <!-- Skill Section -->
+    <section id="skills" class="skills" data-aos="zoom-out">
+        <h2>Skills & Technologies</h2>
+    
+        <div class="skill" >
+            <p>HTML5 & CSS3 (Flexbox, Grid, Responsive Design)</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 90%;" data-percentage="90%"></div>
+            </div>
+        </div>
+     
+        <div class="skill">
+            <p>JavaScript (ES6+) – Interactive Web Development</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 75%;" data-percentage="75%"></div>
+            </div>
+        </div>
+    
+        <div class="skill">
+            <p>Frameworks: Basic knowledge of React.js</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 60%;" data-percentage="60%"></div>
+            </div>
+        </div>
+    
+        <div class="skill">
+            <p>Figma (UI/UX Design, Prototyping)</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 50%;" data-percentage="50%"></div>
+            </div>
+        </div>
+    
+        <div class="skill">
+            <p>Version Control: Git & GitHub</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: 40%;" data-percentage="40%"></div>
+            </div>
+        </div>
+    
+    </section>
+    
+
+    
+    <!-- Projects Section -->
+       <section id="projects" class="projects">
+            <h2>My Projects</h2>
+        
+            <div class="projects-container">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="slide-left">
+                    
+                    <div class="project-info">
+                        <h3>01.Blood Bank Management</h3>
+                        <p>The Blood Bank Management System is a web-based application designed to efficiently manage blood donations, storage, and distribution. This system streamlines the process of blood donation, donor registration, and inventory tracking, ensuring that blood is available when and where it is needed.</p>
+                      <!--  <a href="#" class="btn">View Project</a>-->
+                    </div>
+                </div>
+        
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="slide-right">
+                  
+                    <div class="project-info">
+                        <h3>02.Online Voting System</h3>
+                        <p>The Online Voting System is a secure and user-friendly web application designed to facilitate digital elections for colleges and institutions. It ensures a transparent, efficient, and tamper-proof voting process, allowing students to cast their votes remotely.</p>
+                       <!-- <a href="#" class="btn">View Project</a>-->
+                    </div>
+                </div>
+        
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="slide-up">
+                    <div class="project-info">
+                        <h3>03.Book E-Commerce Website</h3>
+                        <p>The Book E-Commerce Website is an online platform that allows users to browse, search, and purchase books effortlessly. This system provides a seamless shopping experience with features like book categorization, and user reviews, making it a one-stop solution for book lovers.</p>
+                        <!--<a href="#" class="btn">View Project</a>-->
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </section>
+
+    <section id="contact" class="contact" data-aos="zoom-in">
+        <h2>Contact Me</h2>
+        <p>Let's connect Feel free to reach out for collaborations or inquiries.</p>
+    
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <form action="https://api.web3forms.com/submit" method="POST"class="contact-form">
+                <input type="hidden" name="access_key" value="2cb64fa1-919c-468f-8260-97e6f57fec8b">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+    
+            <!-- Social Media Links -->
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/s-balaji-a21342222/recent-activity/all/" target="_blank"><img src="./linkedin.png" alt="LinkedIn"></a>
+                <a href="https://github.com/Balajiselvaraju" target="_blank"><img src="./github.png" alt="GitHub"></a>
+                <a href="https://wa.me/qr/3BHLSRN4SUTDO1" target="_blank"><img src="./whatsapp.png" alt="whatsapp"></a>
+                <a href="mailto:balajiselvarajumail@gmail.com">
+                    <img src="./email.png" alt="Gmail Icon" >
+                </a>
+                
+            </div>
+        </div>
+    </section>
+    
+    
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Balaji | Web Developer</p>
+    </footer>
+   
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+      </script>
+</body>
+</html>
